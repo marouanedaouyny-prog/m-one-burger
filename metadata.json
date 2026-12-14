@@ -1,0 +1,6 @@
+{
+  "name": "M-One Burgers",
+  "description": "M-One Burgers — smash burgers, online ordering, and interactive restaurant location map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
