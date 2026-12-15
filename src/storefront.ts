@@ -456,7 +456,7 @@ export function initStorefront(): void {
         <button type="button" class="modal-close" aria-label="Close">&times;</button>
         <div class="modal-grid">
           <div class="modal-media">
-            <img src="${item.image}" alt="${itemTitle}" />
+            <img src="${item.image}" alt="${itemTitle}" loading="lazy" />
           </div>
           <div class="modal-body">
             <span class="card-kicker">${itemKicker} · ${item.calories}</span>
@@ -784,7 +784,7 @@ export function initStorefront(): void {
       const thumbSrc = item.image || catalogMatch?.image || '';
 
       row.innerHTML = `
-        ${thumbSrc ? `<img class="cart-row-thumb" src="${thumbSrc}" alt="${displayTitle}" />` : ''}
+        ${thumbSrc ? `<img class="cart-row-thumb" src="${thumbSrc}" alt="${displayTitle}" loading="lazy" />` : ''}
         <div class="cart-row-main">
           <div class="cart-row-title"></div>
           ${details ? `<div class="cart-row-meta"></div>` : ''}
