@@ -109,7 +109,6 @@ Declared via `@font-face` in `index.html` and loaded with `font-display: block`.
 ## Demo
 
 - Live site (Netlify): https://m-one-burger.netlify.app/
-- Video demo: `linkedin/projects/burger mone/post.mp4` (screen recording of the site in action)
 
 ## Deploy to Netlify
 
